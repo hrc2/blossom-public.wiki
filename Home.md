@@ -1,3 +1,5 @@
+# Blossom Build Guide
+
 Welcome to the Blossom Build Guide. You will need access to a 12x12" laser cutter and a small-scale 3D printer, in addition to some basic home tools.
 
 The guide has three stages:
